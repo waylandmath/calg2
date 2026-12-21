@@ -1,0 +1,50 @@
+{
+  "title": "C. Algebra 2 Study Practice",
+  "footer": "© Wayland High School · Made by Mr. Hopps and Claude",
+  "start": "u4",
+  "units": [
+    {
+      "id": "u1", "tab": "Unit 1", "name": "Systems", "word": "test",
+      "src": "Percentages are estimates from the unit test and quiz.",
+      "source_docs": "Unit 1 Test (draft v4, no point values) and Unit 1 Linear Systems Quiz",
+      "pts": { "s-gsys": 8, "s-gineq": 6, "s-linsys": 6, "s-word": 4, "s-lineq": 4, "s-write": 4, "s-line": 3, "s-circ": 3, "s-calc": 3, "s-pts": 3, "s-glines": 2, "s-skills": 2 },
+      "groups": [
+        { "name": "Graphing inequalities", "ids": ["s-gsys", "s-gineq", "s-write", "s-pts"] },
+        { "name": "Solving systems", "ids": ["s-linsys", "s-word", "s-circ", "s-calc", "s-glines"] },
+        { "name": "Lines and inequalities", "ids": ["s-lineq", "s-line", "s-skills"] }
+      ]
+    },
+    {
+      "id": "u2", "tab": "Unit 2", "name": "Functions & transformations", "word": "test",
+      "source_docs": "Functions Unit Test A key (53 points) and Unit 2 Quiz Version B",
+      "pts": { "f-rep": 6, "f-ops": 7, "f-fon": 4, "f-dr": 4, "f-pweval": 7, "f-pwwrite": 5, "f-pwgraph": 6, "t-graph": 4, "t-write": 3, "t-desc": 3, "t-points": 4 },
+      "groups": [
+        { "name": "Piecewise functions", "ids": ["f-pweval", "f-pwgraph", "f-pwwrite"] },
+        { "name": "Transformations", "ids": ["t-graph", "t-points", "t-write", "t-desc"] },
+        { "name": "Function notation", "ids": ["f-ops", "f-rep"] },
+        { "name": "Reading graphs", "ids": ["f-fon", "f-dr"] }
+      ]
+    },
+    {
+      "id": "u3", "tab": "Unit 3", "name": "Quadratics", "word": "test",
+      "src": "Percentages are estimates from the unit test.",
+      "source_docs": "Quadratics Test Form B (no point values)",
+      "pts": { "q-graph": 8, "q-feat": 7, "q-factor": 6, "q-solve": 6, "q-formula": 6, "q-write": 6, "q-proj": 6, "q-system": 4, "q-area": 4, "q-ineq": 3 },
+      "groups": [
+        { "name": "Parabolas", "ids": ["q-graph", "q-feat", "q-write"] },
+        { "name": "Factoring and solving", "ids": ["q-factor", "q-solve", "q-formula", "q-ineq"] },
+        { "name": "Systems and word problems", "ids": ["q-system", "q-proj", "q-area"] }
+      ]
+    },
+    {
+      "id": "u4", "tab": "Unit 4", "name": "Polynomials", "word": "quiz",
+      "source_docs": "Polynomials Quiz A key (32 points) and Polynomials HW 4",
+      "pts": { "p-match": 16, "p-solve": 6, "p-write": 3, "p-ineq": 3, "p-factor": 2, "p-std-end": 0.667, "p-fac-end": 0.667, "p-graph-end": 0.666 },
+      "groups": [
+        { "name": "Biggest part of the quiz", "ids": ["p-match", "p-solve"] },
+        { "name": "Also on the quiz", "ids": ["p-write", "p-ineq", "p-factor"] },
+        { "name": "Building blocks", "note": "Only 6% of the quiz on their own, but you use end behavior in every graph.", "ids": ["p-std-end", "p-fac-end", "p-graph-end"], "shared": true }
+      ]
+    }
+  ]
+}
