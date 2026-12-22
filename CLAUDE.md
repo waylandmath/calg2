@@ -16,6 +16,8 @@ CLAUDE.md for the workflow, the problem type contract and the build/test command
 - Interval notation for domain/range (single intervals, no unions) and for quadratic and polynomial
   inequalities (unions allowed). Linear inequalities get both the inequality and the interval.
 - Vertical changes are "taller/shorter" when a > 0, "stretched/shrunk" when a flip is involved.
+- Graphing problems: intercepts and vertices are whole numbers (no fractional y-intercepts),
+  even when a stretch factor like 1/4 is a fraction.
 - Quadratics: real roots only. "Solve by factoring" never uses pure x² = c (that is square-rooting).
 - Function or not: no equations of sideways parabolas or sideways V's (their graphs are fine);
   circle equations are in.
